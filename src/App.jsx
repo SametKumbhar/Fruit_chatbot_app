@@ -76,7 +76,7 @@ function App() {
       <section className="hero wrap" id="home">
         <div className="hero-copy">
           <span className="eyebrow">FRESH • NATURAL • DELICIOUS</span>
-          <h1>Samet food.<br/><em>Good mood.</em><br/>Every day.</h1>
+          <h1>Healthy food.<br/><em>Good mood.</em><br/>Every day.</h1>
           <p>Bring home nature's sweetest goodness. Discover handpicked fruits bursting with freshness and flavour.</p>
           <a className="primary-btn" href="#products">Explore fresh picks <span>→</span></a>
           <div className="trust"><span>🌱</span><div><b>Picked with care</b><small>Freshness you can feel good about</small></div></div>
